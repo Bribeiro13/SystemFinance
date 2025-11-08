@@ -1,0 +1,32 @@
+﻿<Window x:Class="SystemFinance.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SystemFinance" Height="400" Width="800" Background="#E6E6E6">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Cabeçalho -->
+        <Border Background="#002A8D" CornerRadius="10" Padding="20">
+            <StackPanel>
+                <TextBlock Text="Olá, Fulano!" FontSize="26" FontWeight="Bold" Foreground="White"/>
+                <Border Background="#E6E6E6" CornerRadius="10" Margin="0,20,0,0" Padding="10">
+                    <StackPanel>
+                        <TextBlock Text="Conta corrente" FontSize="16" Margin="5,0,0,0"/>
+                        <TextBlock x:Name="txtSaldo" Text="R$ ****" FontSize="18" Margin="5,5,0,0"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Border>
+
+        <!-- Botões -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,20,0,0" >
+            <Button Content="Sacar" Width="120" Height="50" Background="#002A8D" Foreground="White" FontSize="16" Margin="10" Click="Sacar_Click"/>
+            <Button Content="Depositar" Width="120" Height="50" Background="#002A8D" Foreground="White" FontSize="16" Margin="10" Click="Depositar_Click"/>
+            <Button Content="Transferir" Width="120" Height="50" Background="#002A8D" Foreground="White" FontSize="16" Margin="10" Click="Transferir_Click"/>
+            <Button Content="Poupança" Width="120" Height="50" Background="#002A8D" Foreground="White" FontSize="16" Margin="10" Click="Poupanca_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
